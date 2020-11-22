@@ -1,8 +1,5 @@
 Currently I have a few elements that are functional in some sort of fashion, continuously working on fleshing out the details.
 
-## Engine
-This is the core engine houses all of the running systems and processes. An application using Gamesys would create an engine instance and operate on it from there. It contains all of the game content as well as the basic core game looping and interface methods. The only requirement is the same requirements on a run function that will run on the main thread, as per the [pixel](https://github.com/faiface/pixel) graphics library that it uses. A simple app would create a run function with some game initialization and then call Engine.Run() at the end of that function. This function in turn would be run from the main function, via pixelgl.Run(run). I'll create a more sane example in a bit.
-
 ## Scene
 This is the basic group of elements that is displayed in a game window. A scene can have multiple Views, however it will only contain one map, on the premise that it's loaded map can have multiple views, based on different characters possibly being in different places. Eventually I think we will be able to display and or run multiple scenes at a time, but my poor brain only allows for one at a time for now.
 
