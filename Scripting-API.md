@@ -9,7 +9,7 @@ Scripting abilities are already in place, there's a number of commands available
 - **file:** The map file to load into the scene.
 - **bgcolor:** The background color to use for this scene.
 
-### NewView scene_id view_id x y width height bgcolor
+### NewView
 - **scene_id:** The string id to reference this scene.
 - **view_id:** The string id to reference this view.
 - **x:** The x position of the view on the scene.
