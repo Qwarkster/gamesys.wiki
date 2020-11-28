@@ -10,7 +10,7 @@ Scripting abilities are already in place, there's a number of commands available
 - **bgcolor:** The background color to use for this scene.
 
 ### NewView
-- **scene_id:** The string id to reference this scene.
+- **scene_id:** The string id to reference the scene we are adding the view to.
 - **view_id:** The string id to reference this view.
 - **x:** The x position of the view on the scene.
 - **y:** The y position of the view on the scene.
